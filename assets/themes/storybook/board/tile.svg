@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-88 -46 176 102">
+
+  <defs><linearGradient id="stone" x2="0" y2="1"><stop stop-color="#fff8e7"/><stop offset="1" stop-color="#eadbbf"/></linearGradient></defs>
+  <path d="M0-40 76 0 0 40-76 0Z" transform="translate(0 7)" fill="#bda788" stroke="#85735e" stroke-width="1.7"/>
+  <path d="M0-40 76 0 0 40-76 0Z" fill="url(#stone)" stroke="#87735d" stroke-width="1.7"/>
+  <path d="M-67 0 0-35 67 0" fill="none" stroke="#fffefd" stroke-opacity=".85" stroke-width="1.8"/>
+</svg>

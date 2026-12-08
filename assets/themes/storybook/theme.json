@@ -1,0 +1,75 @@
+{
+  "styles": [
+    "theme.css",
+    "dice.css"
+  ],
+  "templates": {
+    "home": "screens/home.html",
+    "match": "screens/match.html",
+    "player": "screens/player.html",
+    "property": "screens/property.html",
+    "dialog": "screens/dialog.html",
+    "result": "screens/result.html",
+    "dice": "screens/dice.html",
+    "button": "screens/button.html"
+  },
+  "players": [
+    "blue-courier",
+    "harbor-boy"
+  ],
+  "characters": {
+    "blue-courier": {
+      "poses": {
+        "portrait": "characters/blue-courier-face.webp",
+        "standing": "characters/blue-courier-standing.webp"
+      }
+    },
+    "harbor-boy": {
+      "poses": {
+        "portrait": "characters/harbor-boy-face.webp",
+        "standing": "characters/harbor-boy-standing.webp"
+      }
+    }
+  },
+  "board": {
+    "background": "board/harbor.webp",
+    "surface": "board/quay.svg",
+    "tile": "board/tile.svg",
+    "corner": "board/corner.svg",
+    "start": "board/start.svg",
+    "stop": "board/stop.svg",
+    "event": "board/event.svg",
+    "sight": "board/sight.svg",
+    "property": "board/property.svg"
+  },
+  "buildings": {
+    "1": "buildings/market.webp",
+    "2": "buildings/warehouse.webp",
+    "3": "buildings/inn.webp",
+    "4": "buildings/lighthouse.webp"
+  },
+  "diceSkins": {
+    "ivory": {
+      "label": "アイボリー",
+      "faces": [
+        "dice/ivory-1.svg",
+        "dice/ivory-2.svg",
+        "dice/ivory-3.svg",
+        "dice/ivory-4.svg",
+        "dice/ivory-5.svg",
+        "dice/ivory-6.svg"
+      ]
+    },
+    "lagoon": {
+      "label": "波間",
+      "faces": [
+        "dice/sea-1.svg",
+        "dice/sea-2.svg",
+        "dice/sea-3.svg",
+        "dice/sea-4.svg",
+        "dice/sea-5.svg",
+        "dice/sea-6.svg"
+      ]
+    }
+  }
+}

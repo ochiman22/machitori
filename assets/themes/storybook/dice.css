@@ -1,0 +1,58 @@
+.machitori-dice {
+  position: relative;
+  inline-size: 100%;
+  block-size: 100%;
+  --edge: clamp(22px, 8.4vmin, 49px);
+  --travel: clamp(24px, 10vmin, 62px);
+  --half-edge: calc(var(--edge) / 2);
+  pointer-events: none;
+  isolation: isolate;
+  overflow: clip;
+}
+.machitori-dice__result {
+  position: absolute;
+  inset: 1% 0 auto;
+  z-index: 1;
+  text-align: center;
+  color: #102c44;
+  font: 900 clamp(23px, 5.9vmin, 44px)/1 system-ui, sans-serif;
+  text-shadow: 0 2px 0 #fff9;
+  margin: 0;
+}
+.machitori-dice__landing {
+  position: absolute;
+  inset-block-start: 65%;
+  inset-inline-start: 50%;
+  inline-size: var(--edge);
+  block-size: var(--edge);
+  transform: translate(calc(-50% + var(--offset)), -50%);
+  perspective: 600px;
+}
+.machitori-dice__landing::before {
+  content: "";
+  position: absolute;
+  inset: 75% -10% -8%;
+  background: #12365452;
+  border-radius: 50%;
+  filter: blur(4px);
+}
+.machitori-dice__flight,
+.machitori-dice__camera,
+.machitori-dice__cube {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+.machitori-dice__camera { transform: rotateX(-32deg) rotateY(-25deg); }
+.machitori-dice__face {
+  position: absolute;
+  inset: 0;
+  border-radius: 14%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-color: #fff2d4;
+  box-shadow: inset 0 0 0 1px #293c52, inset 0 -3px 5px #80683a28;
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+.machitori-dice__face { box-shadow: inset 0 0 0 1px #1d3249, inset 0 2px 3px #fff8, inset 0 -4px 6px #84623330 }
